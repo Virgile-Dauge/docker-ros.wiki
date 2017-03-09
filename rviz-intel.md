@@ -21,7 +21,7 @@ See [docker-compose basics](https://github.com/virgileTN/docker-ros/wiki/docker-
 Just add a new service in the service list :
 ```
 rviz:
-  image: "coucou"
+  image: virgiletn/docker-ros:kinetic-rviz-intel
   container_name: rviz
   depends_on:
     - "master"
@@ -32,4 +32,4 @@ rviz:
   volumes:
       - /tmp/.X11-unix:/tmp/.X11-unix
 ```
-You obviously need a ros master service called 'master' in our case. 
+You obviously need a ros master service called 'master' in our case.
