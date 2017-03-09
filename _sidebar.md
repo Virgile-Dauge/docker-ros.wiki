@@ -4,12 +4,12 @@
 * [[install]]
 
 **Usage**
-* [[Installation]]
+* [[command line]]
 * [[docker-compose]]
 
 **Images**
 * [[List of available images]]
   * [[core]]
-  * [[catkin_ws]]
+  * [[catkin-ws]]
   * [[rviz-intel]]
   * [[full-gui-intel]]
