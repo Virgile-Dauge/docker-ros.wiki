@@ -2,6 +2,7 @@
 
 **Installation**
 * [[install]]
+* [[hardware-acceleration]]
 
 **Usage**
 * [[command line]]
