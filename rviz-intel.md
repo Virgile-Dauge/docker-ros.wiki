@@ -32,3 +32,4 @@ rviz:
   volumes:
       - /tmp/.X11-unix:/tmp/.X11-unix
 ```
+You obviously need a ros master service called 'master' in our case. 
