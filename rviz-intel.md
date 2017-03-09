@@ -11,7 +11,8 @@ docker run -it --rm \
                       --env="DISPLAY" \
                       virgiletn/docker-ros:kinetic-rviz-intel
 ```
-the -it option allows visuals returns in console.
-the --rm option Automatically remove the container when it exits
-the --name option is optionnal, thus it's always a good idea to name containers
-See [network](https://github.com/virgileTN/docker-ros/wiki/network) for more details on how to use --net option.
+Options Details :
+* the -it option allows visuals returns in console. (optionnal)
+* the --rm option Automatically remove the container when it exits (optionnal)
+* the --name option simply name, it's always a good idea to name containers (optionnal)
+* See [network](https://github.com/virgileTN/docker-ros/wiki/network) for more details on how to use --net option.
