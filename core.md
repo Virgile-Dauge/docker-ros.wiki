@@ -1,8 +1,8 @@
 The core image is designed to be lighweight as possible, and to be used as roscore.
 
-The simpliest way to launch it is the following :
+The simpliest way to launch is the following (the network foo must be created first see [network](https://github.com/virgileTN/docker-ros/wiki/network) ):
 ```
-docker run -i \
+docker run -it \
             --rm \
             --net foo \
             --name master \
