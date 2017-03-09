@@ -1,7 +1,7 @@
 [Home](Home)
 
 **Installation**
-* [[install]]
+* [[docker]]
 * [[hardware-acceleration]]
 
 **Usage**
