@@ -1,9 +1,22 @@
 ##Docker run Options
 
-* -it  allows visuals returns in console.
-* --rm  Automatically remove the container when it exits
-* --name  simply name, it's always a good idea to name containers
-* --net See [network](https://github.com/virgileTN/docker-ros/wiki/network) for more details.
+```
+-it  
+```
+allows visuals returns in console.
+```
+--rm  
+```
+Automatically remove the container when it exits
+```
+--name coucou  
+```
+simply name the container (in this case it will be called coucou), it's always a good idea to name containers
+```
+--net foo
+```
+give access to the foo network
+See [network](https://github.com/virgileTN/docker-ros/wiki/network) for more details.
 
 ##specific Ros options
 ```
