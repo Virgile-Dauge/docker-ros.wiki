@@ -1,5 +1,7 @@
 The rviz-intel image is designed to allow rviz visualisation tool easy use.
 It require [Intel Hardware acceleration](https://github.com/virgileTN/docker-ros/wiki/Install#intel) to be installed on your computer.
+
+##Docker cli
 The simpliest way to launch it is the following :
 ```
 docker run -it --rm \
@@ -12,3 +14,21 @@ docker run -it --rm \
                       virgiletn/docker-ros:kinetic-rviz-intel
 ```
 Please see [Launch options page](https://github.com/virgileTN/docker-ros/wiki/launch-options) for more details on options.
+
+##docker compose
+See [docker-compose basics](https://github.com/virgileTN/docker-ros/wiki/docker-compose) if not already done.
+
+Just add a new service in the service list :
+```
+rviz:
+  image: "coucou"
+  container_name: rviz
+  depends_on:
+    - "master"
+  environment:
+      - "ROS_HOSTNAME=rviz"
+      - "ROS_MASTER_URI=http://master:11311"
+      - "DISPLAY"
+  volumes:
+      - /tmp/.X11-unix:/tmp/.X11-unix
+```
