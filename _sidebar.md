@@ -6,6 +6,7 @@
 **Usage**
 * [[command line]]
 * [[docker-compose]]
+* [[launch-options]]
 
 **Images**
 * [[List of available images]]

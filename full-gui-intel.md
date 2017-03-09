@@ -15,9 +15,4 @@ docker run -it --rm \
                       --env="DISPLAY" \
                       virgiletn/docker-ros:kinetic-full-gui-intel
 ```
-
-Options Details :
-* the -it option allows visuals returns in console. (optionnal)
-* the --rm option Automatically remove the container when it exits (optionnal)
-* the --name option simply name, it's always a good idea to name containers (optionnal)
-* See [network](https://github.com/virgileTN/docker-ros/wiki/network) for more details on how to use --net option.
+Please see [Launch options page](https://github.com/virgileTN/docker-ros/wiki/launch-options) for more details on options.
