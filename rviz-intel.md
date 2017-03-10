@@ -11,7 +11,8 @@ docker run -it --rm \
                       --env ROS_MASTER_URI=http://master:11311 \
                       --volume=/tmp/.X11-unix:/tmp/.X11-unix \
                       --env="DISPLAY" \
-                      virgiletn/docker-ros:kinetic-rviz-intel
+                      virgiletn/docker-ros:kinetic-rviz-intel \
+                      rosrun rviz rviz
 ```
 Please see [Launch options page](https://github.com/virgileTN/docker-ros/wiki/launch-options) for more details on options.
 
@@ -31,5 +32,7 @@ rviz:
       - "DISPLAY"
   volumes:
       - /tmp/.X11-unix:/tmp/.X11-unix
+  command:
+      - rosrun rviz rviz
 ```
 You obviously need a ros master service called 'master' in our case.
