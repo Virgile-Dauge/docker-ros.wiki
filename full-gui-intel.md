@@ -13,6 +13,7 @@ docker run -it --rm \
                       --env ROS_MASTER_URI=http://master:11311 \
                       --volume=/tmp/.X11-unix:/tmp/.X11-unix \
                       --env="DISPLAY" \
+                      --env QT_X11_NO_MITSHM=1 \
                       virgiletn/docker-ros:kinetic-full-gui-intel
 ```
 Please see [Launch options page](https://github.com/virgileTN/docker-ros/wiki/launch-options) for more details on options.
