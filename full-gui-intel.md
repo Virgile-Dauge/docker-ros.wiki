@@ -7,7 +7,7 @@ It require [Intel Hardware acceleration](https://github.com/virgileTN/docker-ros
 The simpliest way to launch it is the following :
 ```
 docker run -it --rm \
-                      --net foo \
+                      --net simple-network \
                       --name full-gui-intel \
                       --env ROS_HOSTNAME=full-gui-intel \
                       --env ROS_MASTER_URI=http://master:11311 \

@@ -4,7 +4,7 @@ The simpliest way to launch is the following (the network foo must be created fi
 ```
 docker run -it \
             --rm \
-            --net foo \
+            --net simple-network \
             --name master \
             virgiletn/docker-ros:kinetic-core
 ```
