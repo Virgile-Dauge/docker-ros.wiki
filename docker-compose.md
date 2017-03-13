@@ -4,7 +4,8 @@ Docker-compose allows to launch multiple services as containers. You will need t
 docker-compose up
 ```
 
-##docker-compose file example
+##docker-compose simple file example
+A docker-compose file should at least have a version and a list of services. The version depends on docker-compose software version.
 ```
 version: '3'
 services:
@@ -26,3 +27,7 @@ services:
     command:
         - rosrun rviz rviz
 ```
+
+The `depends_on` ensure in our example that the ros master is in the list.
+
+Here, a docker network is automatically created with the name of the `docker-compose.yml` directory.
