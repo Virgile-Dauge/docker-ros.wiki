@@ -24,8 +24,7 @@ services:
         - "DISPLAY"
     volumes:
         - /tmp/.X11-unix:/tmp/.X11-unix
-    command:
-        - rosrun rviz rviz
+    command: [rosrun, rviz, rviz] 
 ```
 
 The `depends_on` ensure in our example that the ros master is in the list.

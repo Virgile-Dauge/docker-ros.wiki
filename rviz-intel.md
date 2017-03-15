@@ -32,7 +32,6 @@ rviz:
       - "DISPLAY"
   volumes:
       - /tmp/.X11-unix:/tmp/.X11-unix
-  command:
-      - rosrun rviz rviz
+  command: [rosrun, rviz, rviz] 
 ```
 You obviously need a ros master service called 'master' in our case.
