@@ -1,6 +1,14 @@
 The rviz-intel image is designed to allow rviz visualisation tool easy use.
 It require [Intel Hardware acceleration](https://github.com/virgileTN/docker-ros/wiki/Install#intel) to be installed on your computer.
 
+You need to grant acces to your host machine xServer by launching the following :
+```
+xhost +
+```
+It grants acces to your xServer to any connected devices so be carefull and close it after use :
+```
+xhost -
+```
 ##Docker cli
 The simpliest way to launch it is the following :
 ```
@@ -32,6 +40,6 @@ rviz:
       - "DISPLAY"
   volumes:
       - /tmp/.X11-unix:/tmp/.X11-unix
-  command: [rosrun, rviz, rviz] 
+  command: [rosrun, rviz, rviz]
 ```
 You obviously need a ros master service called 'master' in our case.
