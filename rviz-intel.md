@@ -12,15 +12,16 @@ xhost -
 ##Docker cli
 The simpliest way to launch it is the following :
 ```
-docker run -it --rm \
-                      --net simple-network \
-                      --name rviz \
-                      --env ROS_HOSTNAME=rviz \
-                      --env ROS_MASTER_URI=http://master:11311 \
-                      --volume=/tmp/.X11-unix:/tmp/.X11-unix \
-                      --env="DISPLAY" \
-                      virgiletn/docker-ros:kinetic-rviz-intel \
-                      rosrun rviz rviz
+docker run -it \
+              --rm \
+              --net host \
+              --name rviz \
+              --env ROS_HOSTNAME=$HOSTNAME \
+              -ROS_MASTER_URI=http://$HOSTNAME:11311 \
+              --volume=/tmp/.X11-unix:/tmp/.X11-unix \
+              --env="DISPLAY" \
+              virgiletn/docker-ros:kinetic-rviz-intel \
+              rosrun rviz rviz
 ```
 Please see [Launch options page](https://github.com/virgileTN/docker-ros/wiki/launch-options) for more details on options.
 
