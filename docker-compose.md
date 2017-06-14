@@ -1,10 +1,10 @@
-##intro
+## intro
 Docker-compose allows to launch multiple services as containers. You will need to write a `docker-compose.yml`, then run a simple command :
 ```
 docker-compose up
 ```
 
-##docker-compose simple file example
+## docker-compose simple file example
 A docker-compose file should at least have a version and a list of services. The version depends on docker-compose software version.
 ```
 version: '3'
@@ -24,7 +24,7 @@ services:
         - "DISPLAY"
     volumes:
         - /tmp/.X11-unix:/tmp/.X11-unix
-    command: [rosrun, rviz, rviz] 
+    command: [rosrun, rviz, rviz]
 ```
 
 The `depends_on` ensure in our example that the ros master is in the list.

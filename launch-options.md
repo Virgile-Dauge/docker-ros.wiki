@@ -1,4 +1,4 @@
-##Docker run Options
+## Docker run Options
 
 ```
 -it  
@@ -18,7 +18,7 @@ simply name the container (in this case it will be called coucou), it's always a
 give access to the foo network
 See [network](https://github.com/virgileTN/docker-ros/wiki/network) for more details.
 
-##specific Ros options
+## specific Ros options
 ```
 --env ROS_HOSTNAME=node-example-name \
 ```
@@ -28,7 +28,7 @@ Is used for setting the current container node name
 ```
 Is used for finding rosmaster
 
-##specific Graphic acceleration options
+## specific Graphic acceleration options
 
 ```
 --volume=/tmp/.X11-unix:/tmp/.X11-unix \

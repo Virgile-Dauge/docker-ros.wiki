@@ -10,7 +10,7 @@ docker run -it \
 ```
 Please see [Launch options page](https://github.com/virgileTN/docker-ros/wiki/launch-options) for more details on options.
 
-##docker compose
+## docker compose
 See [docker-compose basics](https://github.com/virgileTN/docker-ros/wiki/docker-compose) if not already done.
 
 Just add a new service in the service list :
