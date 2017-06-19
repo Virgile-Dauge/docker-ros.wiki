@@ -19,7 +19,7 @@ services:
     depends_on:
       - "master"
     environment:
-        - "ROS_HOSTNAME=rviz"
+        - "ROS_HOSTNAME=master"
         - "ROS_MASTER_URI=http://master:11311"
         - "DISPLAY"
     volumes:
